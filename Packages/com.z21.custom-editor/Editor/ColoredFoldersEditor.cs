@@ -84,7 +84,7 @@ namespace Z21.CustomEditor
             string folderPath = AssetDatabase.GetAssetPath(Selection.activeObject);
             string folderGUID = AssetDatabase.GUIDFromAssetPath(folderPath).ToString();
 
-            string iconPath = "Assets/Icons/" + m_iconName + ".png";
+            string iconPath = "Packages/com.z21.custom-editor/Editor/Icons/" + m_iconName + ".png";
             string iconGUID = AssetDatabase.GUIDFromAssetPath(iconPath).ToString();
 
             CustomEditorPrefs.SetString(folderGUID, iconGUID);

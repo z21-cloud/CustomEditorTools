@@ -187,6 +187,12 @@
       },
       "url": "https://packages.unity.com"
     },
+    "com.z21.custom-editor": {
+      "version": "file:com.z21.custom-editor",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",
       "depth": 0,

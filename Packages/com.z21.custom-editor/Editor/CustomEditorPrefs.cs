@@ -80,7 +80,7 @@ namespace Z21.CustomEditor
     [InitializeOnLoad]
     public static class CustomEditorPrefs
     {
-        private const string DATA_PATH = "Assets/CustomEditorData.txt";
+        private const string DATA_PATH = "ProjectSettings/Z21_FolderColors.json";
         private static Data dataObj;
 
         private static Data DataInstance
