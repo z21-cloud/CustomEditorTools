@@ -17,6 +17,7 @@ namespace Z21.CustomEditor
         [MenuItem("Assets/z21/Blue", false, PRIORITY)]
         private static void Blue()
         {
+            ColoredFoldersEditor.SetIconName("Blue");
             Debug.Log("Blue folder");
         }
 
@@ -24,12 +25,14 @@ namespace Z21.CustomEditor
         [MenuItem("Assets/z21/Red", false, PRIORITY)]
         private static void Red()
         {
+            ColoredFoldersEditor.SetIconName("Red");
             Debug.Log("Red folder");
         }
 
         [MenuItem("Assets/z21/Green", false, PRIORITY)]
         private static void Green()
         {
+            ColoredFoldersEditor.SetIconName("Green");
             Debug.Log("Green folder");
         }
 
@@ -43,6 +46,7 @@ namespace Z21.CustomEditor
         private static void ResetIcon()
         {
             Debug.Log("Reset Icon");
+            ColoredFoldersEditor.ResetFolderText();
         }
 
         [MenuItem("Assets/z21/Red", true)]
