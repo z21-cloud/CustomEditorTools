@@ -33,7 +33,7 @@ namespace Z21.CustomEditor
             Color backgroundColor;
             Rect folderRect = GetFolderRect(selectionRect, out backgroundColor);
 
-            string iconGUID = EditorPrefs.GetString(guid, "");
+            string iconGUID = CustomEditorPrefs.GetString(guid, "");
             if (iconGUID == "" ||
                  iconGUID == "00000000000000000000000000000000") return;
 
@@ -87,7 +87,7 @@ namespace Z21.CustomEditor
             string iconPath = "Assets/Icons/" + m_iconName + ".png";
             string iconGUID = AssetDatabase.GUIDFromAssetPath(iconPath).ToString();
 
-            EditorPrefs.SetString(folderGUID, iconGUID);
+            CustomEditorPrefs.SetString(folderGUID, iconGUID);
 
             //iconName = m_iconName;
         }
@@ -96,7 +96,7 @@ namespace Z21.CustomEditor
         {
             string folderPath = AssetDatabase.GetAssetPath(Selection.activeObject);
             string folderGUID = AssetDatabase.GUIDFromAssetPath(folderPath).ToString();
-            EditorPrefs.DeleteKey(folderGUID);
+            CustomEditorPrefs.DeleteKey(folderGUID);
         }
     }
 }

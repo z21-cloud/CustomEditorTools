@@ -34,9 +34,9 @@ namespace Z21.CustomEditor
                 string foldetTextPath = AssetDatabase.GetAssetPath(selectedObject);
                 string foldetTextGUID = AssetDatabase.GUIDFromAssetPath(foldetTextPath).ToString();
 
-                Debug.Log(foldetTextGUID);
+                Debug.Log(foldetTextGUID); 
 
-                EditorPrefs.SetString(selectedFolderGUID, foldetTextGUID);
+                CustomEditorPrefs.SetString(selectedFolderGUID, foldetTextGUID);
             }
         }
 
