@@ -24,8 +24,6 @@ namespace Z21.CustomEditor
         
         static ColoredFoldersEditor()
         {
-            Debug.Log("Reload");
-
             EditorApplication.projectWindowItemOnGUI -= OnGUI;
             EditorApplication.projectWindowItemOnGUI += OnGUI;
         }
@@ -36,7 +34,8 @@ namespace Z21.CustomEditor
             Rect folderRect = GetFolderRect(selectionRect, out backgroundColor);
 
             string iconGUID = EditorPrefs.GetString(guid, "");
-            if (iconGUID == "") return;
+            if (iconGUID == "" ||
+                 iconGUID == "00000000000000000000000000000000") return;
 
             //if (Selection.activeObject == null) return;
 

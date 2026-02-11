@@ -40,6 +40,7 @@ namespace Z21.CustomEditor
         private static void CustomIcon()
         {
             Debug.Log("Custom Icon");
+            IconFoldersEditor.ChooseCustomIcon();
         }
 
         [MenuItem("Assets/z21/Reset Icon", false, PRIORITY + PRIORITY_SEPARATOR)]
